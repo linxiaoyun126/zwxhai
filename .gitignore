@@ -1,0 +1,5 @@
+.DS_Store
+*.tmp
+__pycache__/
+# 内部多媒体流水线与产物，不随技术说明公开
+multimedia/
